@@ -1,2 +1,1 @@
-* ### What Examination Controller can do?
-* 
+### What Examination Controller can do?
