@@ -18,5 +18,7 @@ Functional Requirements:
 5) Comparison data of selected branches only shall be presented.
 
 Graphs:
-1) Employee and Student Attendance: Ratio of absentees, on leave and present of specific month. The month can be specified by the executive.
-2) 
+1) Employee and Student Attendance (Branch Wise): Ratio of absentees, on leave and present of specific month. The month can be specified by the executive.
+2) Financial Reports: Balance Sheet of specified Month in graphical form.
+3) Income of every month of specific year, in Bar Chart.
+4) Comparison of Profit Loss. Specified date wise.
