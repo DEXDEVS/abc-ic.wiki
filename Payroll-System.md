@@ -21,3 +21,7 @@
            ii) Left / Separate
 15 Make Indiviual employee report
 16 Manage the salary according to performance (as bonus)
+17 Show their salaries on their web portal
+18 Salary & Wages Reports deduction comes to Absence Deduct & Stamp Deduct.
+19 Overtime Report
+20 Executive Attendance Summary
