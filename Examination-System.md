@@ -5,7 +5,7 @@
 	Manage exam schedules / Datasheets
 	Marks sheets
 # Actors of Exam module
-                     ###  **1. Exam controller**
+                    ** 1. Exam controller**
 1.	Can mange exam grades according to the requirement.
      a.	Create / Edit / View / Delete
 2.	Can mange marks Weightage of subjects of relevant classes.
